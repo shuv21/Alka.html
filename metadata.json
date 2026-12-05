@@ -1,0 +1,6 @@
+{
+  "name": "Forever Yours — For Alka",
+  "description": "A romantic interactive proposal from Lavish to Alka with a heart explosion celebration, rose petals, pink confetti, glowing particles, and romantic sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
